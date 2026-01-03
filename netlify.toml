@@ -1,12 +1,11 @@
 [build]
-  publish = "dist/port-folio"
-  command = "npm run build"
-
-[[redirects]]
-  from = "/*"
-  to = "/index.html"
-  status = 200
+command = "npm run build"
+publish = "dist/port-folio/browser"
 
 [build.environment]
-  NODE_VERSION = "18"
+NODE_VERSION = "18"
 
+[[redirects]]
+from = "/*"
+to = "/index.html"
+status = 200
