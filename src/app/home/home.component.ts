@@ -200,11 +200,17 @@ export class HomeComponent implements OnInit {
     this.projectsData.showViewMore = allProjects.length > 4;
   }
 
-  // Get email link with subject and body
-  getEmailLink(): string {
+  // Get Gmail compose link (works in browser without desktop email client)
+  getGmailComposeLink(): string {
     const subject = encodeURIComponent('Portfolio Contact - Let\'s Connect');
     const body = encodeURIComponent('Hi Yash,\n\nI would like to connect with you regarding...\n\nBest regards,');
-    return `mailto:${this.contactData.email}?subject=${subject}&body=${body}`;
+    return `https://mail.google.com/mail/?view=cm&fs=1&to=${this.contactData.email}&su=${subject}&body=${body}`;
+  }
+
+  // Send email handler - opens Gmail compose in new tab
+  sendEmail(): void {
+    const gmailLink = this.getGmailComposeLink();
+    window.open(gmailLink, '_blank', 'noopener,noreferrer');
   }
 
   // Smooth scroll to section
