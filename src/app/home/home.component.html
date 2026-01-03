@@ -2,7 +2,7 @@
 <header class="header">
   <nav class="nav">
     <div class="logo">YM</div>
-    <ul class="nav-links">
+    <ul class="nav-links" [class.active]="isMenuOpen">
       <li *ngFor="let link of navLinks">
         <a (click)="$event.preventDefault(); scrollToSection(link.href.substring(1))" class="nav-link">{{ link.label }}</a>
       </li>
@@ -10,7 +10,7 @@
     <a [href]="resumeUrl" download class="btn-resume" target="_blank">
       <i class="fas fa-download"></i> Download CV
     </a>
-    <div class="hamburger">
+    <div class="hamburger" [class.active]="isMenuOpen" (click)="toggleMenu()">
       <span></span>
       <span></span>
       <span></span>

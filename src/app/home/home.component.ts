@@ -65,6 +65,7 @@ interface Experience {
 })
 export class HomeComponent implements OnInit {
   resumeUrl = '/Yash-k-Maisuriya.pdf';
+  isMenuOpen = false;
 
   // Navigation data
   navLinks = [
@@ -221,6 +222,13 @@ export class HomeComponent implements OnInit {
         behavior: 'smooth',
         block: 'start'
       });
+      // Close mobile menu after clicking a link
+      this.isMenuOpen = false;
     }
+  }
+
+  // Toggle mobile menu
+  toggleMenu(): void {
+    this.isMenuOpen = !this.isMenuOpen;
   }
 }
