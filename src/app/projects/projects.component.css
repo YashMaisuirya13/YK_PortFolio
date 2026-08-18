@@ -1,123 +1,153 @@
+/* Modern 3D & Metallic Grey/Charcoal Styles for Standalone Projects Page */
+
 .projects-page {
   min-height: 100vh;
-  background: #ffffff;
+  background: var(--bg-dark);
+  color: var(--text-main);
+  position: relative;
 }
 
 .projects-header {
-  background: linear-gradient(135deg, #f8fafc 0%, #e5e7eb 100%);
-  padding: 2rem 0;
-  border-bottom: 1px solid #e5e7eb;
-}
-
-.container {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 2rem;
+  background: radial-gradient(circle at 50% 0%, rgba(51, 65, 85, 0.5) 0%, var(--bg-dark) 80%);
+  padding: 3.5rem 0 2.5rem;
+  border-bottom: 1px solid var(--border-glass);
+  position: relative;
 }
 
 .back-link {
-  display: inline-block;
-  color: #374151;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--accent-grey);
   text-decoration: none;
   font-weight: 600;
-  margin-bottom: 1rem;
-  transition: color 0.3s ease;
+  margin-bottom: 1.5rem;
+  transition: all 0.3s ease;
+  padding: 0.5rem 1rem;
+  border-radius: 30px;
+  background: rgba(51, 65, 85, 0.4);
+  border: 1px solid rgba(226, 232, 240, 0.2);
 }
 
 .back-link:hover {
-  color: #1f2937;
+  background: var(--gradient-button);
+  color: #0f172a;
+  border-color: transparent;
+  transform: translateX(-4px);
+  box-shadow: 0 5px 15px rgba(255, 255, 255, 0.2);
 }
 
 .page-title {
-  font-size: 3rem;
+  font-family: var(--font-heading);
+  font-size: 3.2rem;
   font-weight: 800;
-  color: #1f2937;
+  background: var(--gradient-main);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
   margin: 0;
+  letter-spacing: -1px;
 }
 
 .projects-section {
-  padding: 80px 0;
-  background: #ffffff;
+  padding: 90px 0;
+  background: var(--bg-dark);
 }
 
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-  gap: 3rem;
+  gap: 2.8rem;
+  perspective: 1200px;
 }
 
 .project-card {
-  background: #f9fafb;
-  border-radius: 15px;
+  background: var(--bg-card);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-radius: 24px;
   overflow: hidden;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid var(--border-glass);
+  box-shadow: var(--shadow-3d);
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+  transform-style: preserve-3d;
+  display: flex;
+  flex-direction: column;
 }
 
 .project-card:hover {
-  transform: translateY(-10px);
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  transform: translateY(-12px) rotateX(3deg) rotateY(-2deg) scale(1.02);
+  background: var(--bg-card-hover);
+  border-color: var(--border-glass-glow);
+  box-shadow: var(--shadow-3d-hover);
 }
 
 .project-content {
-  padding: 2rem;
+  padding: 2.4rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
 }
 
 .project-content h3 {
-  font-size: 1.5rem;
-  margin-bottom: 1rem;
-  color: #1f2937;
+  font-family: var(--font-heading);
+  font-size: 1.7rem;
+  font-weight: 700;
+  margin-bottom: 1.2rem;
+  color: var(--text-main);
 }
 
 .project-content p {
-  color: #6b7280;
-  margin-bottom: 1.5rem;
-  line-height: 1.6;
+  color: var(--text-dim);
+  margin-bottom: 2rem;
+  line-height: 1.75;
+  font-size: 1rem;
+  flex-grow: 1;
 }
 
 .project-tech {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.5rem;
-  margin-bottom: 1.5rem;
+  gap: 0.6rem;
+  margin-bottom: 1.8rem;
 }
 
 .project-tech span {
-  background: #e5e7eb;
-  color: #374151;
-  padding: 0.3rem 0.8rem;
-  border-radius: 15px;
-  font-size: 0.8rem;
-  font-weight: 500;
+  background: rgba(71, 85, 105, 0.4);
+  color: var(--accent-grey);
+  border: 1px solid rgba(226, 232, 240, 0.2);
+  padding: 0.4rem 0.95rem;
+  border-radius: 20px;
+  font-size: 0.82rem;
+  font-weight: 600;
 }
 
 .project-links {
   display: flex;
-  gap: 1rem;
+  gap: 1.2rem;
 }
 
 .project-link {
   text-decoration: none;
-  color: #374151;
+  color: var(--accent-grey);
   font-weight: 600;
-  transition: color 0.3s ease;
+  transition: all 0.3s ease;
 }
 
 .project-link:hover {
-  color: #1f2937;
+  color: var(--text-main);
 }
 
 @media (max-width: 768px) {
   .page-title {
-    font-size: 2rem;
+    font-size: 2.2rem;
   }
 
   .projects-grid {
     grid-template-columns: 1fr;
   }
 
-  .container {
-    padding: 0 1rem;
+  .project-content {
+    padding: 1.8rem;
   }
 }
-

@@ -129,8 +129,21 @@ export class HomeComponent implements OnInit {
     experiences: [
       {
         company: 'CodeX Lancers',
+        position: 'SDE 1',
+        duration: '2025 Jul – 2026 Jul',
+        location: 'Surat, Gujarat, India',
+        responsibilities: [
+          'Spearheaded the development and maintenance of Enterprise ERP & POS systems, implementing real-time inventory and sales tracking.',
+          'Engineered and managed end-to-end features for the Songwriting & Audio Management platform across desktop and web applications.',
+          'Designed scalable RESTful APIs using .NET Web API and built dynamic, responsive user interfaces with Angular.',
+          'Optimized SQL database schemas and Entity Framework queries, improving overall application stability and query performance.'
+        ],
+        technologies: ['.NET Core', '.NET Web API', 'Angular', 'WinUI', 'WPF', 'MS SQL Server', 'Entity Framework']
+      },
+      {
+        company: 'CodeX Lancers',
         position: 'Junior .Net Developer',
-        duration: '2024 Jul – Present',
+        duration: '2024 Jul – 2025 Jul',
         location: 'Surat, Gujarat, India',
         responsibilities: [
           'Contributing to the development and maintenance of diverse enterprise software solutions using the .NET ecosystem.',
@@ -171,14 +184,13 @@ export class HomeComponent implements OnInit {
     description: 'I\'m currently open to new opportunities and collaborations in the .NET ecosystem. Let\'s build something great!',
     email: 'yash.k.maisuriya@gmail.com',
     details: [
-      { icon: 'icon-email', value: 'yash.k.maisuriya@gmail.com' },
-      { icon: 'icon-phone', value: '+91 9727852143' },
-      { icon: 'icon-location', value: 'Surat, Gujarat, India' }
+      { icon: 'fas fa-envelope', value: 'yash.k.maisuriya@gmail.com' },
+      { icon: 'fas fa-phone', value: '+91 9727852143' },
+      { icon: 'fas fa-location-dot', value: 'Surat, Gujarat, India' }
     ],
     socialLinks: [
-      { name: 'LinkedIn', url: 'https://linkedin.com/in/yash-maisuriya' },
-      { name: 'GitHub', url: 'https://github.com/YashMaisuirya13' },
-      //{ name: 'Portfolio', url: '#' }
+      { name: 'LinkedIn', icon: 'fab fa-linkedin', url: 'https://linkedin.com/in/yash-maisuriya' },
+      { name: 'GitHub', icon: 'fab fa-github', url: 'https://github.com/YashMaisuirya13' },
     ],
     form: {
       namePlaceholder: 'Your Name',

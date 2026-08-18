@@ -14,22 +14,22 @@ export interface Project {
 export class ProjectsService {
   private projects: Project[] = [
     {
-      title: 'Link ERP & POS System',
+      title: 'Enterprise ERP & POS System',
       description: 'An Enterprise Resource Planning system supporting inventory, finance, and sales, featuring a fully integrated WinUI Windows application for real-time POS updates.',
       technologies: ['.NET (C#)', 'Angular', 'WinUI', 'SQL Server'],
       liveDemoUrl: '#',
       githubUrl: '#'
     },
     {
-      title: 'SongWriterDB',
+      title: 'Songwriting & Audio Management Platform',
       description: 'A comprehensive creative platform for songwriters. Developed a WPF desktop app for audio recording and a Razor Pages web app for global access.',
       technologies: ['.NET', 'WPF', 'Minimal APIs', 'SQLite', 'Entity Framework'],
       liveDemoUrl: '#',
       githubUrl: '#'
     },
     {
-      title: 'ISAweb',
-      description: 'A web-based automation platform for membership management for the Indian Society of Anesthesiology, featuring responsive UI and RESTful services.',
+      title: 'Medical Society Management Web Portal',
+      description: 'A web-based automation platform for membership management for professional medical societies, featuring responsive UI and RESTful services.',
       technologies: ['Angular', '.NET Web API', 'MSSQL', 'Entity Framework'],
       liveDemoUrl: '#',
       githubUrl: '#'

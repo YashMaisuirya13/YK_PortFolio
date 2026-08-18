@@ -7,7 +7,7 @@
         <a (click)="$event.preventDefault(); scrollToSection(link.href.substring(1))" class="nav-link">{{ link.label }}</a>
       </li>
     </ul>
-    <a [href]="resumeUrl" download class="btn-resume" target="_blank">
+    <a [href]="resumeUrl" download class="btn btn-resume" target="_blank">
       <i class="fas fa-download"></i> Download CV
     </a>
     <div class="hamburger" [class.active]="isMenuOpen" (click)="toggleMenu()">
@@ -134,7 +134,10 @@
           </div>
         </div>
         <div class="social-links">
-          <a *ngFor="let social of contactData.socialLinks" [href]="social.url" class="social-link">{{ social.name }}</a>
+          <a *ngFor="let social of contactData.socialLinks" [href]="social.url" class="social-link" target="_blank" rel="noopener">
+            <i [class]="social.icon" *ngIf="social.icon"></i>
+            <span>{{ social.name }}</span>
+          </a>
         </div>
         <div class="contact-email-button">
           <a (click)="sendEmail(); $event.preventDefault()" class="btn btn-primary" role="button" style="cursor: pointer;">
